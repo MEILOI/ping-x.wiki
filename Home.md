@@ -1,4 +1,20 @@
 Welcome to the ping-x wiki!
+#!/bin/bash
+### 安装 ###
+# 创建 pingx 目录
+mkdir -p ~/pingx
+
+# 进入 pingx 目录
+cd ~/pingx
+
+# 下载 pingx.sh 脚本
+curl -O https://raw.githubusercontent.com/MEILOI/ping-x/main/pingx.sh
+
+# 赋予执行权限
+chmod +x pingx.sh
+
+# 执行 pingx.sh
+./pingx.sh
 
 
 ### 说明 ###
