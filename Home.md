@@ -14,7 +14,7 @@ curl -O https://raw.githubusercontent.com/MEILOI/ping-x/main/pingx.sh
 chmod +x pingx.sh
 
 # 执行 pingx.sh
-./pingx.sh
+./pingx.sh <主机地址1> [<主机地址2> ... <主机地址N>]
 
 
 ### 说明 ###
